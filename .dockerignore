@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+.vscode
+data
+mail
+legacy
+logs
+tests
+__pycache__
+**/__pycache__
+*.pyc
+README.md

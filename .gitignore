@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+
+# Secrets and local runtime data
+.env
+.env.*
+!.env.example
+/data/
+/mail/
+/logs/
+/legacy/
+/.vscode/
+/.ssh/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+secret.key
+*.key
+*.pem
+assets/_preview*
+*.log

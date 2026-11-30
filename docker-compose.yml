@@ -1,0 +1,19 @@
+services:
+  check-mail-bot:
+    build: .
+    container_name: check-mail-bot
+    restart: unless-stopped
+    environment:
+      - TZ=Europe/Moscow
+    env_file:
+      - .env
+    volumes:
+      # База настроек и ключ шифрования должны переживать перезапуски.
+      - ./data:/app/data
+    # Bind mount на Windows/Docker Desktop: root пишет в ./data без возни с правами.
+    user: "0:0"
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
